@@ -1,0 +1,537 @@
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+
+body{
+   
+    background-color:#222831;
+    color: #eeeeee;
+    
+    margin: 0;
+   
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 15px;
+}
+
+
+header img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #b50000;
+}
+hr{
+    border: 0.5px solid #b50000;
+    margin: 1rem auto;
+    max-width: 1200px;
+    opacity: 70%;
+}
+ol {
+  
+  margin: 2rem auto;
+  padding: 0 20px;
+
+  font-size: 1.5rem;
+}
+
+
+
+
+
+
+
+
+ol li {
+  margin: 1.5rem 0;
+  
+  max-width: 1200px;
+ 
+}
+
+
+a{
+    color: #00adb5;
+    text-decoration: none;
+   content:right;
+}
+a:hover{
+    text-decoration: underline;
+}
+h1{
+    font-size: 2rem;
+    color: #b50000;
+    margin-left: 20px;
+}
+h1:hover{
+    text-decoration: underline;
+}
+table{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+  
+  color: white;
+  content: center;
+  top: 0;
+  z-index: 1000;
+}
+td {
+    border: 1px solid #b50000;
+    padding: 10px;
+    text-align: center;
+    position: relative; /* لضبط موضع التولتيب داخل الخلية */
+    
+}
+
+
+
+
+td a{
+    color: #eeeeee;
+}
+
+td a:hover{
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#surahs{
+    font-size: 1.5rem;
+    color: #00adb5;
+    text-decoration: none;
+}
+#surahs:hover{
+    text-decoration: underline;
+}
+#clickSound{
+    display:none;
+}
+.footer{
+    text-align: center;
+    margin: 2rem auto;
+    color: #eeeeee;
+}
+.footer a{
+    color: #00adb5;
+    text-decoration: none;
+}
+.footer a:hover{
+    text-decoration: underline;
+}
+
+
+  .container {
+  display: flex;
+    justify-content: flex-end; /* توسيط الأزرار أفقياً */
+    gap: 20px; /* المسافة بين الأزرار */
+  width: 1200px;
+
+}  
+
+    .button {
+        background-color: #00adb5;
+        border: none;
+        color: white;
+        padding: 10px 20px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        margin: 4px 2px;
+        cursor: pointer;
+        border-radius: 8px;
+    }
+    
+    .button:hover {
+        background-color: #008c99;
+    }
+
+
+
+th, td {
+    white-space: nowrap; /* منع التفاف النص داخل الخلايا */
+    padding: 10px;
+    border: 1px solid #b50000;
+    
+
+
+
+
+}
+th {
+    background-color: #00adb5;
+    color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1; /* لضمان بقاء العناوين فوق باقي المحتوى */
+}
+td {
+    background-color: #393e46;
+    color: #eeeeee;
+}
+
+td a {
+    color: #00adb5;
+}
+td a:hover {
+    text-decoration: underline;
+}
+
+th {
+  position: sticky;
+  top: 100px; /* ضبط المسافة من الأعلى حسب الحاجة */
+  z-index: 1;
+}
+
+/* th نفسها */
+.th-btn {
+  position: relative;       /* مهم جدًا */
+  height: 60px;
+
+
+  display: flex;
+  justify-content: center;  /* أفقي */
+  align-items: flex-start;  /* فوق */
+  padding-top: 6px;
+}
+.th-btn .tooltip-text {
+  visibility: hidden;
+  width: 120px;
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px 0;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%; /* فوق الزر */
+  left: 50%;
+  margin-left: -60px; /* نصف العرض */
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.th-btn:hover .tooltip-text {
+  visibility: visible;
+  opacity: 1;
+}
+.button svg {
+  fill: white;
+}
+.button svg:hover {
+  fill: #eeeeee;
+}
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+
+    
+
+}
+.button a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.button:hover {
+    background-color: #990000;
+}
+table {
+  border-collapse: collapse;
+}
+
+
+tr {
+  border-bottom: 1px solid #eee;
+}
+
+
+
+.sora-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sora-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.play-btn {
+  width: 35px;
+  height: 35px;
+
+  border-radius: 50%;
+  border: none;
+
+  background: #0066cc;
+  color: #fff;
+
+  font-size: 18px;
+  cursor: pointer;
+}
+.box {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero {
+ 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 300px;
+}
+
+
+
+.hero {
+ 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 300px;
+}
+.sora-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+}
+
+.play-btn {
+  background: #b50000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.play-btn:hover {
+  background: #8f0000;
+}
+
+.sora-number {
+  font-weight: bold;
+  width: 30px;
+}
+h2{
+  color: #b50000;
+}
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+  background: #0f172a;
+  color: white;
+  content: center;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin-inline-end: auto ;
+  padding: 0;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.menu a:hover {
+  color: #22c55e;
+}
+
+/* زر الموبايل */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: white;
+  cursor: pointer;
+}
+
+
+
+@media (max-width: 768px) {
+  .menu {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #0f172a;
+    flex-direction: column;
+    width: 200px;
+    display: none;
+    padding: 10px;
+  }
+
+  .menu.show {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+  
+
+ 
+
+.menu.open {
+  display: block;
+}
+
+
+
+  
+}
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+.hero {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-image img {
+    width: 60px;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.hero-text {
+    margin-top: 15px;
+    color: #111;
+}
+
+.hero-text h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 25px;
+    background-color: #00adb5;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #008b94;
+}
+h3{
+  color: #b50000;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

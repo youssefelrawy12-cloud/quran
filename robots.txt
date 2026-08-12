@@ -1,0 +1,6 @@
+# السماح لكل محركات البحث بالزحف لجميع الصفحات
+User-agent: *
+Disallow:
+
+# موقع خريطة الموقع Sitemap
+Sitemap: https://https://qraanmp3.netlify.app/sitemap.xml
